@@ -20,11 +20,15 @@
   <a href="https://github.com/Mouse-ai#js-contribution-activity-description">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mouse-ai/Mouse-ai/refs/heads/main/profile/activity-still.webp" />
-      <img src="profile/activity.webp" width="680" alt="Календарь публичной активности Mouse-ai за год, в фиолетовых тонах" />
+      <img src="profile/activity-snake.webp" width="680" alt="Анимированный календарь публичной активности Mouse-ai: фиолетовая змейка собирает клетки с вкладами" />
     </picture>
   </a>
 </p>
 
-<p align="center">
-  <strong>Проекты</strong> · <a href="https://github.com/Mouse-ai/arch-hyprland-dotfiles">Arch + Hyprland</a> · <a href="https://github.com/Mouse-ai/PlantSeg">PlantSeg</a> · <a href="https://github.com/Mouse-ai/nodus-app">Nodus</a>
-</p>
+## Проекты
+
+- [GraphQL Coverage Proxy](https://github.com/QualiMeter/GraphQL-Coverage-Proxy-Beckend)
+- [Витрина ИТ-проектов УУНиТ](https://github.com/QualiMeter/Vitrina-proectov)
+- [AnonPulse](https://github.com/QualiMeter/AnonPulse_Beckend)
+- [RTK Education CRM](https://github.com/QualiMeter/CRMfront)
+- [Arch + Hyprland](https://github.com/Mouse-ai/arch-hyprland-dotfiles)
