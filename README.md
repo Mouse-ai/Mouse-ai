@@ -20,7 +20,8 @@
   <a href="https://github.com/Mouse-ai#js-contribution-activity-description">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mouse-ai/Mouse-ai/refs/heads/main/profile/activity-still.webp" />
-      <img src="profile/activity-snake.webp" width="680" alt="Анимированный календарь публичной активности Mouse-ai: фиолетовая змейка собирает клетки с вкладами" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mouse-ai/Mouse-ai/refs/heads/main/profile/activity-snake-dark.svg" />
+      <img src="profile/activity-snake.svg" width="680" alt="Анимированный календарь публичной активности Mouse-ai: фиолетовая змейка собирает клетки с вкладами" />
     </picture>
   </a>
 </p>
